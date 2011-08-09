@@ -13,3 +13,9 @@ websetup.py contains the table definitions. Just invoke:
 
 
 paster setup-app development.ini
+
+
+
+To import a database from a .sql file:
+
+> mysql -u root -p XXX -h localhost abstrackr < file.sql
