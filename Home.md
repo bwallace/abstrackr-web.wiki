@@ -18,4 +18,4 @@ paster setup-app development.ini
 
 To import a database from a .sql file:
 
-> mysql -u root -p XXX -h localhost abstrackr < file.sql
+> mysql -u root -p abstrackr < file.sql  // (you'll be prompted for a password)
