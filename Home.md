@@ -15,6 +15,9 @@ websetup.py contains the table definitions. Just invoke:
 paster setup-app development.ini
 
 
+To export database to a .sql file:
+
+> mysqldump -u root -p abstrackr > dump.sql (you will be prompted for a password)
 
 To import a database from a .sql file:
 
