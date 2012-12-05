@@ -22,3 +22,9 @@ To export database to a .sql file:
 To import a database from a .sql file:
 
 > mysql -u root -p abstrackr < file.sql  // (you'll be prompted for a password)
+
+NOTES
+
+On OS X, you need to use mysqld_safe, ie.,
+
+> /usr/local/mysql/bin/mysqld_safe
