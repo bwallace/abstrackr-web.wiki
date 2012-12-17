@@ -28,3 +28,7 @@ NOTES
 On OS X, you need to use mysqld_safe, ie.,
 
 > /usr/local/mysql/bin/mysqld_safe
+
+To activate virtual env on OS X, use
+
+> source bin/activate
