@@ -33,6 +33,6 @@ To activate virtual env on OS X, use
 
 > source bin/activate
 
-Alternatively, just run commands from within the bin subdirectory. e.g., within abstrackr-web/env/bin,
+Alternatively, just run commands from within the bin subdirectory. e.g., 
 
-> sudo ./paster serve --reload ../../development.ini
+> sudo env/bin/paster serve --reload development.ini
