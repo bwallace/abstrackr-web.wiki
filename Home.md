@@ -32,3 +32,7 @@ On OS X, you need to use mysqld_safe, ie.,
 To activate virtual env on OS X, use
 
 > source bin/activate
+
+Alternatively, just run commands from within the bin subdirectory. e.g., within abstrackr-web/env/bin,
+
+> sudo ./paster serve --reload ../../development.ini
