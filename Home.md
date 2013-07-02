@@ -36,3 +36,9 @@ To activate virtual env on OS X, use
 Alternatively, just run commands from within the bin subdirectory. e.g., 
 
 > sudo env/bin/paster serve --reload development.ini
+
+MySql note for myself:
+
+> select count(*) from Labels l left join Citations c on l.study_id=c.citation_id where l.review_id=XXX group by study_id having count(*)<2;
+
+
