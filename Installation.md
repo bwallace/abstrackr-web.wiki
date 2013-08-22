@@ -12,14 +12,14 @@ Create a virtualenv with python2
 
     mkvirtualenv --python=python2 abstrackr
 
-Create a root folder for the app, and enter
+Create a root folder for the app. I will refer to this folder as 'project root' from now on
 
     mkdir abstrackr
     cd abstrackr
 
 Eutils, Pygooglechart and numpy cannot be build with easy_install and thus are not included as prerequisites in the egg. The next steps describe how to install these manually.
 
-With the new environment activated, install Eutils
+With the new environment activated, run the following commands from within the 'project root' folder
 
     git clone https://github.com/hpiwowar/eutils
     cd eutils
@@ -39,11 +39,11 @@ Install Abstrackr
 
     easy_install abstrackr
 
-Make a copy of the sample.ini (call it development.ini for example) and modify the following line
+Make a copy of the sample.ini (call it development.ini for example) and place it inside the 'project root' folder. Then modify the following line
 
     sqlalchemy.url = mysql://<username>:<password>@127.0.0.1:3306/<database>
 
-In development.ini look for "# Mailing configurations" within the [app:main] section and modify accordingly
+Next look for "# Mailing configurations" within the [app:main] section of the development.ini file and modify the following lines accordingly
 
     smtp_host = localhost
     smtp_port = 25
@@ -61,7 +61,7 @@ Remove the following comment in the .ini file when you are ready for production
 
 The next command will build your database tables, provided the database has been setup correctly and the user has the proper rights
 
-Run the following command from the directory development.ini 
+Run the following command from the 'project root' directory
 
     paster setup-app development.ini
 
