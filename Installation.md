@@ -8,18 +8,24 @@ Please ensure that you have the following programs installed
 I will be covering installation that has been tested in a Linux environment. Windows installations
 will be similar but will require some modifications to the commands. The order of operations should be identical for the most part.
 
-Create virtualenv with python2
+Create a virtualenv with python2
 
     mkvirtualenv --python=python2 abstrackr
 
+Create a root folder for the app, and enter
+
+    mkdir abstrackr
+    cd abstrackr
+
 Eutils, Pygooglechart and numpy cannot be build with easy_install and thus are not included as prerequisites in the egg. The next steps describe how to install these manually.
 
-Install eutils
+With the new environment activated, install Eutils
 
     git clone https://github.com/hpiwowar/eutils
     cd eutils
     python setup.py build
     python setup.py install
+    cd ..
 
 Install PyGoogleChart
 
@@ -29,19 +35,25 @@ Install Numpy
 
     pip install numpy
 
-With the new environment activated, load dependencies with
+Install Abstrackr
 
-    easy_install abstrackr-0.2dev-py2.7.egg
-
-Prepare database
-
-    CREATE USER 'username'@'localhost' IDENTIFY BY 'password';
-    GRANT ALL PRIVILEGES ON <database>.* TO 'username'@'localhost';
-    CREATE SCHEMA <database>;
+    easy_install abstrackr
 
 Make a copy of the sample.ini (call it development.ini for example) and modify the following line
 
     sqlalchemy.url = mysql://<username>:<password>@127.0.0.1:3306/<database>
+
+In development.ini look for "# Mailing configurations" within the [app:main] section and modify accordingly
+
+    smtp_host = localhost
+    smtp_port = 25
+    sender = noreply@cooldomain.org
+
+Prepare the database
+
+    CREATE USER 'username'@'localhost' IDENTIFY BY 'password';
+    GRANT ALL PRIVILEGES ON <database>.* TO 'username'@'localhost';
+    CREATE SCHEMA <database>;
 
 Remove the following comment in the .ini file when you are ready for production
 
@@ -49,12 +61,9 @@ Remove the following comment in the .ini file when you are ready for production
 
 The next command will build your database tables, provided the database has been setup correctly and the user has the proper rights
 
-From the root directory run the following command
+Run the following command from the directory development.ini 
 
     paster setup-app development.ini
-
-Correct outgoing email server
-    
 
 Start the server
 
