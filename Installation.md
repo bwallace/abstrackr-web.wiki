@@ -8,14 +8,6 @@ Please ensure that you have the following programs installed
 I will be covering installation that has been tested in a Linux environment. Windows installations
 will be similar but will require some modifications to the commands. The order of operations should be identical for the most part.
 
-Step one: Clone abstrackr project
-
-    git clone git@github.com:bwallace/abstrackr-web.git abstrackr
-
-Enter the project folder and switch to experimental branch
-
-    git checkout experimental_plus_plus
-
 Create virtualenv with python2
 
     mkvirtualenv --python=python2 abstrackr
@@ -40,6 +32,14 @@ Install Numpy
 With the new environment activated, load dependencies with
 
     easy_install abstrackr-0.2dev-py2.7.egg
+
+Clone abstrackr project
+
+    git clone git@github.com:bwallace/abstrackr-web.git abstrackr
+
+Enter the project folder and switch to experimental branch
+
+    git checkout experimental_plus_plus
 
 Prepare database
 
