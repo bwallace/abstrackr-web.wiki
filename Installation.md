@@ -18,7 +18,7 @@ Enter the project folder and switch to experimental branch
 
 Create virtualenv with python2
 
-    mkvirtualenv --python=python2 abs
+    mkvirtualenv --python=python2 abstrackr
 
 With the new environment activated, load dependencies with
 
