@@ -12,7 +12,7 @@ Create virtualenv with python2
 
     mkvirtualenv --python=python2 abstrackr
 
-Eutils, Pygooglechart and numpy cannot be build with easy_install. The next steps describe how to install these. You may want to perform the next steps outside the Abstrackr project directory.
+Eutils, Pygooglechart and numpy cannot be build with easy_install and thus are not included as prerequisites in the egg. The next steps describe how to install these manually.
 
 Install eutils
 
