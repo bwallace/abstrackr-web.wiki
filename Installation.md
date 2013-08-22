@@ -33,14 +33,6 @@ With the new environment activated, load dependencies with
 
     easy_install abstrackr-0.2dev-py2.7.egg
 
-Clone abstrackr project
-
-    git clone git@github.com:bwallace/abstrackr-web.git abstrackr
-
-Enter the project folder and switch to experimental branch
-
-    git checkout experimental_plus_plus
-
 Prepare database
 
     CREATE USER 'username'@'localhost' IDENTIFY BY 'password';
