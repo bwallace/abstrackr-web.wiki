@@ -38,7 +38,6 @@ Install Numpy
 Install Biopython
 
     pip install "biopython==1.57"
-    (or sudo env ARCHFLAGS="-arch i386" easy_install "biopython==1.57")
 
 Install Abstrackr
 
