@@ -17,7 +17,7 @@ Create a root folder for the app. I will refer to this folder as 'project root' 
     mkdir abstrackr
     cd abstrackr
 
-Eutils, Pygooglechart and numpy cannot be build with easy_install and thus are not included as prerequisites in the egg. The next steps describe how to install these manually.
+Eutils, Pygooglechart, Biopython and numpy cannot be build with easy_install and thus are not included as prerequisites in the egg. The next steps describe how to install these manually.
 
 With the new environment activated, run the following commands from within the 'project root' folder
 
