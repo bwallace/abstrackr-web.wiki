@@ -43,12 +43,24 @@ Install Abstrackr
 
     easy_install abstrackr
 
-Make a copy of the sample.ini (call it development.ini for example) and place it inside the 'project root' folder. Then modify the following line
+Make a copy of the sample.ini (call it development.ini for example) and place it inside the 'project root' folder. Then on the line with 'sqlalchemy.url' modify the parts pertaining to your database name, username and password:
 
+      .
+      .
+    [app:main]
+      .
+      .
+    # SQLAlchemy database URL
     sqlalchemy.url = mysql://<username>:<password>@127.0.0.1:3306/<database>
 
 Next look for "# Mailing configurations" within the [app:main] section of the development.ini file and modify the following lines accordingly
 
+      .
+      .
+    [app:main]
+      .
+      .
+    # Mailing configurations  
     smtp_host = localhost
     smtp_port = 25
     sender = noreply@cooldomain.org
