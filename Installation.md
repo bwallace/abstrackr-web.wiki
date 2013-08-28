@@ -67,7 +67,7 @@ Next look for "# Mailing configurations" within the [app:main] section of the de
 
 Prepare the database
 
-    CREATE USER 'username'@'localhost' IDENTIFY BY 'password';
+    CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';
     GRANT ALL PRIVILEGES ON <database>.* TO 'username'@'localhost';
     CREATE SCHEMA <database>;
 
