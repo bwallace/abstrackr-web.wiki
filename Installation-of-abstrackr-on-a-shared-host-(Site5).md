@@ -45,7 +45,7 @@ easy_install flup
 ```
 9. Copy the sample ini file to the project root folder. I called my ini file "live.ini" - (you will need to refer to this ini file in your Fast CGI server file in a couple of steps time). 
 
-10.Edit the ini file - changing the database name and password to the one you created. Change smtp_host and smtp_port to your own settings (check the Site5 SiteAdmin client e-mail information). I had to use port 2525 on Site5. Make sure debug is set to FALSE. 
+10. Edit the ini file - changing the database name and password to the one you created. Change smtp_host and smtp_port to your own settings (check the Site5 SiteAdmin client e-mail information). I had to use port 2525 on Site5. Make sure debug is set to FALSE. 
 
 11. I also added the following lines to my ini file - I'm not sure if it is strictly necessary
 ```
