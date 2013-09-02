@@ -43,16 +43,22 @@ easy_install abstrackr
 ```
 easy_install flup
 ```
-9. Copy the sample ini file to the project root folder. I called my ini file "live.ini" - (you will need to refer to this ini file in your Fast CGI server file in a couple of steps time). Edit the ini file - changing the database name and password to the one you created. Change smtp_host and smtp_port to your own settings (check the Site5 SiteAdmin client e-mail information). I had to use port 2525 on Site5. Make sure debug is set to FALSE. 
+9. Copy the sample ini file to the project root folder. I called my ini file "live.ini" - (you will need to refer to this ini file in your Fast CGI server file in a couple of steps time). 
 
-10. I also added the following lines to my ini file - I'm not sure if it is strictly necessary
+10.Edit the ini file - changing the database name and password to the one you created. Change smtp_host and smtp_port to your own settings (check the Site5 SiteAdmin client e-mail information). I had to use port 2525 on Site5. Make sure debug is set to FALSE. 
+
+11. I also added the following lines to my ini file - I'm not sure if it is strictly necessary
 ```
 [server:main]
 use = egg:Flup#fcgi_thread
 host = 0.0.0.0
 port = 6500
 ```
-11. create a Fast CGI server file in the ~/public html directory to deploy abstrackr (I called mine "index.fcgi"). Substitute YOURUSERNAME for your own username! Change the permissions on this server file to 755. 
+12. Now you need to build your database tables. Run the following command on your ini file from the 'project root' directory. My ini file is called "live.ini".
+```
+paster setup-app live.ini
+```
+13. create a Fast CGI server file in the ~/public html directory to deploy abstrackr (I called mine "index.fcgi"). Substitute YOURUSERNAME for your own username! Change the permissions on this server file to 755. 
 ```
 #!/home/YOURUSERNAME/myVE/bin/python2.6
 import sys
@@ -64,7 +70,7 @@ app = loadapp('config:/home/YOURUSERNAME/abstrackr/live.ini')
 server = WSGIServer(app)
 server.run()
 ```
-12. Add following lines to the .htaccess file in your ~/public_html directory
+14. Add following lines to the .htaccess file in your ~/public_html directory
 ```
 Options +ExecCGI
 AddHandler fcgid-script .fcgi
