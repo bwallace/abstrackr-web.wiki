@@ -82,3 +82,7 @@ RewriteRule ^index\.fcgi/index\.fcgi(.*)$ index.fcgi/$1 [L]
 RewriteRule ^index\.fcgi/ - [L]
 RewriteRule ^(.*)$ index.fcgi/$1 [L]
 ```
+15. If you want to upgrade to the development version of abstrackr, then activate your virtual environment (as in step 4) then type the following command:
+```
+easy_install --upgrade abstrackr
+```
