@@ -1,4 +1,8 @@
 Abstrackr Setup Instructions
+
+Note: if you use docker, see these instructions: [https://gist.github.com/gertvv/8319889](https://gist.github.com/gertvv/8319889), helpfully provided by [Gert van Valkenhoef](https://gist.github.com/gertvv). Otherwise, continue on.
+
+============================
 ============================
 Please ensure that you have the following programs installed
 * Git ([link](http://git-scm.com/))
