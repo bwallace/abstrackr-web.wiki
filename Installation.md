@@ -1,4 +1,3 @@
-
 Note: if you use docker, see these instructions: [https://gist.github.com/gertvv/8319889](https://gist.github.com/gertvv/8319889), helpfully provided by [Gert van Valkenhoef](https://gist.github.com/gertvv). Otherwise, continue on.
 
 General abstrackr Setup Instructions
@@ -45,6 +44,8 @@ Install Biopython
 Install Abstrackr
 
     easy_install abstrackr
+or
+    easy_install .
 
 Make a copy of the sample.ini (call it development.ini for example) and place it inside the 'project root' folder. Then on the line with 'sqlalchemy.url' modify the parts pertaining to your database name, username and password:
 
