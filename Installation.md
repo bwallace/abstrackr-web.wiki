@@ -12,12 +12,13 @@ will be similar but will require some modifications to the commands. The order o
 
 Create a virtualenv with python2
 
-    mkvirtualenv --python=python2 abstrackr
+    mkvirtualenv --python=python2 abstrackr-web
 
 Create a root folder for the app. I will refer to this folder as 'project root' from now on
 
-    mkdir abstrackr
-    cd abstrackr
+    git clone https://github.com/bwallace/abstrackr-web.git
+    cd abstrackr-web
+    python setup.py install
 
 Eutils, Pygooglechart, Biopython and numpy cannot be build with easy_install and thus are not included as prerequisites in the egg. The next steps describe how to install these manually.
 
@@ -43,9 +44,11 @@ Install Biopython
 
 Install Abstrackr
 
+(== this is no longer required since we cloned the repo with `git clone https://github.com/bwallace/abstrackr-web.git` ==)
     easy_install abstrackr
 or
     easy_install .
+(== end ==)
 
 Make a copy of the sample.ini (call it development.ini for example) and place it inside the 'project root' folder. Then on the line with 'sqlalchemy.url' modify the parts pertaining to your database name, username and password:
 
