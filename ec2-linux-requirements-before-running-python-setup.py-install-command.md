@@ -1,3 +1,5 @@
+# Instructions are for the following Amazon Linux build: Amazon Linux AMI 2016.09.1 (HVM), SSD Volume Type - ami-0b33d91d
+
 ## Install developer packages and upgrade:
     $ sudo yum groupinstall "Development Tools"
     $ sudo yum mysql-devel
